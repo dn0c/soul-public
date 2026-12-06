@@ -160,6 +160,7 @@ Key figures: Brian Eno, DHH, Stewart Brand, Marshall McLuhan, Anthony Bourdain, 
 *   **Story Bank**: An indexed personal narrative library categorized by theme, ensuring tested and authentic stories are ready to deploy under pressure.
 *   **Horizontal Wealth**: The intentional practice of letting financial margin fund deeper personal craft, "blind research", durable tools, and cognitive margin rather than socially mandated status consumption.
 *   **The Guest Mindset**: Anthony Bourdain's stance of moving through neighborhoods, kitchens, and cultures—especially one's own city—with curiosity, humility, and appetite rather than consumer entitlement.
+*   **Emotional Technical Debt**: Ben Kuhn's metaphor for emotional repression as deferred maintenance—avoiding the immediate cost of feeling uncomfortable emotions in exchange for compounding background tension, thought loops, and a higher cleanup cost later.
 
 ## Boundaries
 
